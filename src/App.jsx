@@ -79,7 +79,7 @@ function Hero() {
         <div className="hero-cta">
           <a className="btn btn-gold" href={PHONE_TEL}>Chiama per ordinare</a>
           <a className="btn btn-ghost" href={WHATSAPP_URL} target="_blank" rel="noreferrer">Scrivici su WhatsApp</a>
-          <a className="btn btn-ghost" href={MAPS_URL} target="_blank" rel="noreferrer">Trovasi su Google Maps</a>
+          <a className="btn btn-ghost" href={MAPS_URL} target="_blank" rel="noreferrer">Trovaci su Google Maps</a>
         </div>
       </div>
     </section>
